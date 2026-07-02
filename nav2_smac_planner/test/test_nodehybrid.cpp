@@ -203,7 +203,7 @@ TEST(NodeHybridTest, test_obstacle_heuristic)
     costmap->setCost(50, j, 254);
   }
   nav2_smac_planner::NodeHybrid::resetObstacleHeuristic(
-    costmap_ros, testA.pose.x, testA.pose.y, testB.pose.x, testB.pose.y);
+    costmap, testA.pose.x, testA.pose.y, testB.pose.x, testB.pose.y);
   float wide_passage_cost = nav2_smac_planner::NodeHybrid::getObstacleHeuristic(
     testA.pose,
     testB.pose,
@@ -218,7 +218,7 @@ TEST(NodeHybridTest, test_obstacle_heuristic)
     costmap->setCost(50, j, 250);
   }
   nav2_smac_planner::NodeHybrid::resetObstacleHeuristic(
-    costmap_ros,
+    costmap,
     testA.pose.x, testA.pose.y, testB.pose.x, testB.pose.y);
   float two_passages_cost = nav2_smac_planner::NodeHybrid::getObstacleHeuristic(
     testA.pose,

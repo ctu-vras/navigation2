@@ -232,7 +232,7 @@ void AStarAlgorithm<NodeT>::setGoal(
     }
 
     NodeT::resetObstacleHeuristic(
-      _collision_checker->getCostmapROS(), _start->pose.x, _start->pose.y, mx, my);
+      _costmap, _start->pose.x, _start->pose.y, mx, my);
   }
 
   _goal_manager.setRefGoalCoordinates(ref_goal_coord);

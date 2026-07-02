@@ -54,9 +54,9 @@ public:
    * @param angles The vector of possible angle bins to precompute for
    * orientations for to speed up collision checking, in radians
    */
-  // GridCollisionChecker(
-  //   nav2_costmap_2d::Costmap2D * costmap,
-  //   std::vector<float> & angles);
+  GridCollisionChecker(
+    nav2_costmap_2d::Costmap2D * costmap,
+    std::vector<float> & angles);
 
   /**
    * @brief Set the footprint to use with collision checker
